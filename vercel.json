@@ -1,0 +1,16 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/go/order",
+      "destination": "https://27769pthx76171d7v7gfsnye7h.hop.clickbank.net",
+      "permanent": false
+    },
+    {
+      "source": "/go/order/",
+      "destination": "https://27769pthx76171d7v7gfsnye7h.hop.clickbank.net",
+      "permanent": false
+    }
+  ]
+}
